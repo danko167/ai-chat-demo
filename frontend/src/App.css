@@ -1,0 +1,8 @@
+#root {
+  min-height: 100vh;
+  background: linear-gradient(
+    180deg,
+    var(--mantine-color-teal-0),
+    var(--mantine-color-gray-0)
+  );
+}

@@ -1,0 +1,6 @@
+fastapi
+openai
+uvicorn[standard]
+sqlalchemy
+pydantic
+python-dotenv
